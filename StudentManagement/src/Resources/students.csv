@@ -1,0 +1,8 @@
+StudentID,Name,Major,GPA,Type,CountryOfOrigin,StateOfResidence,Level
+S001,John Doe,IT,3.8,International,Indonesia,,Undergraduate
+S002,Jane Smith,Computer Science,3.5,Domestic,,New South Wales,Undergraduate
+S003,Michael Tan,Data Science,3.9,International,Malaysia,,Postgraduate
+S004,Sarah Johnson,Hospitality,3.7,Domestic,,Victoria,Undergraduate
+S005,Ali Khan,Business,3.6,International,Pakistan,,Postgraduate
+S006,Emma Brown,Art,3.4,Domestic,,Queensland,Undergraduate
+S007,Liam Wilson,Childcare,3.2,International,Canada,,Undergraduate
